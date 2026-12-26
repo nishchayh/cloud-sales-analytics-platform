@@ -201,6 +201,8 @@ Evaluated shipping methods using sales, profit, shipping costs, and average ship
 
 ## Power BI Dashboard
 
+![Sales Analytics Dashboard](Screenshots/Sales%20Analytics%20Dashboard.png)
+
 Developed an interactive Power BI dashboard featuring:
 
 - Total Sales
